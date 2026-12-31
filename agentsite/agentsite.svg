@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="AgentSite">
+  <title>AgentSite</title>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#302B91"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M96 54H416A42 42 0 0 1 458 96V416A42 42 0 0 1 416 458H96A42 42 0 0 1 54 416V96A42 42 0 0 1 96 54ZM86 160V406A20 20 0 0 0 106 426H406A20 20 0 0 0 426 406V160Z"/>
+  <g fill="#302B91">
+    <circle cx="118" cy="108" r="15"/>
+    <circle cx="166" cy="108" r="15"/>
+    <circle cx="214" cy="108" r="15"/>
+  </g>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M224 171A18 18 0 0 0 214 204V222H160A18 18 0 0 0 144 231L118 273A24 24 0 0 0 118 299L144 365A20 20 0 0 0 163 378H285A20 20 0 0 0 304 365L330 299A24 24 0 0 0 330 273L304 231A18 18 0 0 0 288 222H234V204A18 18 0 0 0 224 171Z"/>
+  <g fill="#302B91">
+    <circle cx="184" cy="284" r="21"/>
+    <circle cx="264" cy="284" r="21"/>
+  </g>
+  <path d="M194 328Q224 352 254 328" fill="none" stroke="#302B91" stroke-width="14" stroke-linecap="round"/>
+  <path d="M392 232L360 366" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round"/>
+</svg>
